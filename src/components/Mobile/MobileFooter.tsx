@@ -65,7 +65,10 @@ const MobileFooter = () => {
       </nav>
 
       {/* Copyright */}
-      <div className="mt-5 text-sm leading-6 text-white">
+      <div className="text-xs leading-6 text-gray-300">
+        Florida Lic. #CPC1461071 | Florida Lic. #CGC1539393
+      </div>
+      <div className="text-sm leading-6 text-white">
         © Copyright 2025, All Rights Reserved
       </div>
     </div>

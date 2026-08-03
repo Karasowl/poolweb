@@ -59,6 +59,10 @@ const FooterSection = () => {
           </Link>
         </nav>
 
+        <div className="text-sm text-gray-400 mb-2">
+          Florida Lic. #CPC1461071 | Florida Lic. #CGC1539393
+        </div>
+
         <div className="text-sm text-gray-400">
           © Copyright 2025. All Rights Reserved
         </div>
