@@ -130,6 +130,9 @@ const getLinkClass = (href: string) =>
           <Phone className="h-4 w-4" />
           <span>+1 (239) 580-0766</span>
         </div>
+        <div className="mb-4 text-[11px] leading-5 text-gray-300">
+          Florida Lic. #CPC1461071 | Florida Lic. #CGC1539393
+        </div>
 
         {/* Redes */}
         <div className="flex justify-around items-center gap-4 text-white">

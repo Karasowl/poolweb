@@ -15,6 +15,9 @@ function NavBar() {
 
     return (
         <nav className='flex flex-col items-center w-full px-4 pt-6 gap-2.5 bg-[#F5F9FF]'>
+            <div className='w-full bg-[#0F172A] text-white text-center text-xs font-medium leading-6 py-2 px-4'>
+                Florida Lic. #CPC1461071 | Florida Lic. #CGC1539393
+            </div>
             <div className='w-full max-w-screen-[1920px]'>
                 <div className='flex justify-between items-start w-full'>
 
